@@ -1,0 +1,17 @@
+# This file stores our expert knowledge as data, not code.
+# This makes it easy to update thresholds without changing the Python logic.
+
+POULTRY_THRESHOLDS:
+  chick_0_1:
+    temperature: {min_ideal: 32.0, max_ideal: 35.0, min_critical: 30.0, max_critical: 37.0}
+    humidity:    {min_ideal: 65.0, max_ideal: 70.0, min_critical: 55.0, max_critical: 80.0}
+  grower_2_4:
+    temperature: {min_ideal: 28.0, max_ideal: 30.0, min_critical: 26.0, max_critical: 32.0}
+    humidity:    {min_ideal: 60.0, max_ideal: 70.0, min_critical: 50.0, max_critical: 75.0}
+  adult_5_plus:
+    temperature: {min_ideal: 21.0, max_ideal: 27.0, min_critical: 18.0, max_critical: 30.0}
+    humidity:    {min_ideal: 60.0, max_ideal: 70.0, min_critical: 50.0, max_critical: 75.0}
+  all_stages:
+    pressure:    {min_ideal: -10.0, max_ideal: 10.0, min_critical: -30.0, max_critical: 30.0}
+    tds:         {min_ideal: 300, max_ideal: 500, min_critical: 100, max_critical: 1000}
+    ph:          {min_ideal: 6.5, max_ideal: 7.5, min_critical: 6.0, max_critical: 8.0}
