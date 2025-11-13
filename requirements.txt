@@ -1,20 +1,9 @@
-This file lists the Python packages needed for our ML project.
-
-We will add more as we build out the models.
-
-For data manipulation and analysis
-
-pandas
-
-For numerical operations
-
-numpy
-
-The core machine learning library
-
-scikit-learn
-
-For creating and serving the ML model as an API
-
 fastapi
 uvicorn[standard]
+requests
+pyserial
+PyYAML
+tensorflow
+opencv-python-headless
+Pillow
+python-multipart
